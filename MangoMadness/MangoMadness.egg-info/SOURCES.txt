@@ -1,0 +1,6 @@
+pyproject.toml
+MangoMadness.egg-info/PKG-INFO
+MangoMadness.egg-info/SOURCES.txt
+MangoMadness.egg-info/dependency_links.txt
+MangoMadness.egg-info/requires.txt
+MangoMadness.egg-info/top_level.txt

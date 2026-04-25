@@ -1,0 +1,33 @@
+[project]
+name = "MangoMadness"
+version = "0.1.0"
+description = "MangoMadness - A clean, modular, and professional Python package"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+
+dependencies = [
+    "python-dotenv>=1.0.0",
+    "requests>=2.32.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "black>=24.0.0",
+    "ruff>=0.4.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["MangoMadness*"]
+
+[tool.setuptools.package-dir]
+"" = "."
+
+[tool.setuptools.dynamic]
+version = {attr = "MangoMadness.__version__"}
